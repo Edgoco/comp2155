@@ -1,0 +1,10 @@
+Evaluation
+    name: str
+    grade: Grade
+
+Course
+    code: str
+    Semester: str
+    year: int
+    Evaluations: list<Evaluation>
+    Method:

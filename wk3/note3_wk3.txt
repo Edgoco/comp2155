@@ -1,0 +1,16 @@
+A superhero is basically a person with extra capabilities
+
+if a person has
+    name
+    job
+Superhero
+    hero_name
+    super_power
+
+When you create a clas BASED on another class
+
+OLD                     NEW
+original class          newly created class
+super class             sub class
+base class              deriver class
+parent class            child class
